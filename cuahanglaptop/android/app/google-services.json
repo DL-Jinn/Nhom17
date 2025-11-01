@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "511598558955",
+    "project_id": "baocaocuoikyandroid",
+    "storage_bucket": "baocaocuoikyandroid.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511598558955:android:6b860b6324c5fbd3f208ae",
+        "android_client_info": {
+          "package_name": "com.example.cuahanglaptop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAugM33vQOOpAGXEXA3r6mQix6Jx8QEDqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
